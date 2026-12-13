@@ -7,23 +7,23 @@ class KvCli < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/kovallent/kv-cli/releases/download/v0.17.0/kv-cli-aarch64-apple-darwin.tar.gz"
-      sha256 "d5bde7c356271ac501f614075683b39604ed6b570396351f5e5e1e0f7db87211"
+      url "https://github.com/kovallent/kv-cli/releases/download/v0.17.1/kv-cli-aarch64-apple-darwin.tar.gz"
+      sha256 "84c8b3d68a299b973903c5f9e7238bbb323a94dd997087eb630a9eae531dd41d"
     end
     on_intel do
-      url "https://github.com/kovallent/kv-cli/releases/download/v0.17.0/kv-cli-x86_64-apple-darwin.tar.gz"
-      sha256 "a9924d23ec4bd9d79340c8b6a1a73f1eb5049dbf386228b5a71b5cadb832574f"
+      url "https://github.com/kovallent/kv-cli/releases/download/v0.17.1/kv-cli-x86_64-apple-darwin.tar.gz"
+      sha256 "c512e3e28dd26bf129dc7a1f24f9728dc73a00b73d90e7352ef3e54c368a1aa7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/kovallent/kv-cli/releases/download/v0.17.0/kv-cli-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "3e806b125075bd63ec8d387ac615a5bf7cbee1c9c7dc85d2b113295db11a4260"
+      url "https://github.com/kovallent/kv-cli/releases/download/v0.17.1/kv-cli-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "1619e32d4467ab0e58d904ae05e74bb8916ac9d18460f67597c06ecbb85571b0"
     end
     on_intel do
-      url "https://github.com/kovallent/kv-cli/releases/download/v0.17.0/kv-cli-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9dffdae1b9897dce2fd962c060f6028d828a96fbd714ecd8a487812c41a7488f"
+      url "https://github.com/kovallent/kv-cli/releases/download/v0.17.1/kv-cli-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "83ce31307294922edf9b37a3967f5f176b861254196437a1a9038e8bc34741e4"
     end
   end
 
