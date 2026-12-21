@@ -26,10 +26,14 @@ jobs:
         run: brew tap | grep -qx kovallent/tap || brew tap kovallent/tap "$GITHUB_WORKSPACE"
 
       - name: Install
-        run: brew install kovallent/tap/kv-cli
+        run: brew install kovallent/tap/kovallent
 
       - name: Test
-        run: brew test kovallent/tap/kv-cli
+        run: brew test kovallent/tap/kovallent
 
       - name: Audit
-        run: brew audit --strict kovallent/tap/kv-cli
+        run: brew audit --strict kovallent/tap/kovallent
+
+      # The formula links the pre-rename command, kv-cli, to kov.
+      - name: Old command still works
+        run: kv-cli --version 2>&1 | grep -q "kv-cli is now kov"
